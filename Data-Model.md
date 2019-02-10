@@ -50,7 +50,7 @@ Below is a JSON example of the Employee object.
 Below is a JSON example of the Order object.
 ```
 {
-"order_id": 1,
+  "order_id": 1,
   "user_id": 1,
   "employee_id": 1,
   "donut": [
@@ -89,4 +89,5 @@ Below is a JSON example of the Donut object.
     "sugar"
   ],
   "price": 3.50
+}
 ```
