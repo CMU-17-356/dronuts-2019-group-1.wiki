@@ -11,6 +11,11 @@ This Wiki page contains our team members' initial paper prototype sketches.
 ![](https://i.imgur.com/Wyicn7V.jpg)
 ![](https://i.imgur.com/4DKZJHZ.jpg)
 
+### Jonathan's Employee UI Sketches
+![](https://i.imgur.com/b7exAy7.jpg)
+
+***
+
 # Sketches of customer interface
 ### Joyce's Customer UI Sketches
 ![](https://i.imgur.com/4asVz8V.jpg)
@@ -21,3 +26,6 @@ This Wiki page contains our team members' initial paper prototype sketches.
 ![](https://i.imgur.com/EbnsUoU.jpg)
 ![](https://i.imgur.com/M2U0jwJ.jpg)
 ![](https://i.imgur.com/xLBIWhh.jpg)
+
+### Jonathan's Customer UI Sketches
+![](https://i.imgur.com/Kko2uIn.jpg)
