@@ -20,6 +20,19 @@ Below is a JSON example of the User object.
   "phone_number": 9011234567,
 }
 ```
+User schema/spec:
+```
+{
+  "user_id": Number, // Unique for each user
+  "username": String, // Unique for each user
+  "password": String, // Hashed value
+  "full_name": String,
+  "email": String,
+  "address": String, // or other appropriate location type
+  "phone_number": Number, // or other appropriate phone number type
+}
+```
+
 ### Customer
 Below is a JSON example of the Customer object.
 ```
@@ -32,6 +45,17 @@ Below is a JSON example of the Customer object.
   "credit_card": 1234567898765432
 }
 ```
+Customer schema/spec:
+```
+{
+  "customer_id": Integer, // Unique for each customer
+  "user_id": Number,
+  "address": String,
+  "birthday": ?Date,
+  "fav_donut": String, // match our available donut types
+  "credit_card": Integer // hashed value
+}
+```
 
 ### Employee
 Below is a JSON example of the Employee object.
@@ -40,6 +64,14 @@ Below is a JSON example of the Employee object.
   "employee_id": 1,
   "user_id": 1,
   "position": "manager"
+}
+```
+Employee schema/spec:
+```
+{
+  "employee_id": Number, // Unique for each employee
+  "user_id": Number,
+  "position": String // represents their control within app
 }
 ```
 
@@ -52,6 +84,16 @@ Below is a JSON example of the Order object.
   "employee_id": 1,
   "time": "2012-11-04 14:55:45",
   "drone_id": 1
+}
+```
+Order Schema/Spec:
+```
+{
+  "order_id": Number,
+  "customer_id": Number, // reference existing customer
+  "employee_id": Number, // reference existing employee who's assigned to an order
+  "time": Time, // refer to a specific point of time of purchase
+  "drone_id": Number // reference existing drone
 }
 ```
 
@@ -69,6 +111,16 @@ Below is a JSON example of the Drone object.
   "in_use": "true"
 }
 ```
+Drone schema/spec:
+```
+{
+  "drone_id": Number, // Unique for each drone
+  "drone_name": String, // Unique for each drone
+  "drone_model": String, // defined by drone manufacturer
+  "location": Coordinates, // some data structure representing location coordinates (lat, long)
+  "in_use": Boolean // true if out for delivery, false if charging / idle at store
+}
+```
 
 ## Donut
 Below is a JSON example of the Donut object.
@@ -84,6 +136,15 @@ Below is a JSON example of the Donut object.
   "price": 3.50
 }
 ```
+Donut schema/spec:
+```
+{
+  "donut_id": Number,
+  "donut_name": String,
+  "ingredients": [String],
+  "price": Number // precision to 2 decimal places
+}
+```
 
 ## Donut List
 Below is a JSON example of the Donut List object.
@@ -92,5 +153,13 @@ Below is a JSON example of the Donut List object.
   "donut_list_id": 1,
   "order_id": 1,
   "donut_id": 2
+}
+```
+Donut List schema/spec:
+```
+{
+  "donut_list_id": Number, // unique to each donut list
+  "order_id": Number, // reference an existing Order
+  "donut_id": Number 
 }
 ```
