@@ -16,7 +16,6 @@ Below is a JSON example of the User object.
   "password": "12345",
   "full_name": "Andy Gao",
   "email": "agao@andrew.cmu.edu",
-  "address": "5023 Forbes Ave",
   "phone_number": 9011234567,
 }
 ```
@@ -28,7 +27,6 @@ User schema/spec:
   "password": String, // Hashed value
   "full_name": String,
   "email": String,
-  "address": String, // or other appropriate location type
   "phone_number": Number, // or other appropriate phone number type
 }
 ```
@@ -42,6 +40,7 @@ Below is a JSON example of the Customer object.
   "address": "5023 Forbes Ave",
   "birthday": 12041997,
   "fav_donut": "pineapple",
+  "address": "5023 Forbes Ave",
   "credit_card": 1234567898765432
 }
 ```
@@ -53,6 +52,7 @@ Customer schema/spec:
   "address": String,
   "birthday": ?Date,
   "fav_donut": String, // match our available donut types
+  "address": String, // or other appropriate location type
   "credit_card": Integer // hashed value
 }
 ```
